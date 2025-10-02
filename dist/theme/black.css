@@ -30,7 +30,7 @@ section.has-light-background, section.has-light-background h1, section.has-light
   --r-heading2-size: 1.6em;
   --r-heading3-size: 1.3em;
   --r-heading4-size: 1em;
-  --r-code-font: monospace;
+  --r-code-font: Comic Mono;
   --r-link-color: #42affa;
   --r-link-color-dark: #068de9;
   --r-link-color-hover: #8dcffc;
@@ -129,6 +129,7 @@ section.has-light-background, section.has-light-background h1, section.has-light
 /* Ensure certain elements are never larger than the slide itself */
 .reveal img,
 .reveal video,
+.reveal object,
 .reveal iframe {
   max-width: 95%;
   max-height: 95%;
@@ -209,11 +210,14 @@ section.has-light-background, section.has-light-background h1, section.has-light
   width: 90%;
   margin: var(--r-block-margin) auto;
   text-align: left;
-  font-size: 0.55em;
+  font-size: 0.7em;
   font-family: var(--r-code-font);
   line-height: 1.2em;
   word-wrap: break-word;
-  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.reveal pre.smaller {
+  font-size: 0.55em;
 }
 
 .reveal code {
